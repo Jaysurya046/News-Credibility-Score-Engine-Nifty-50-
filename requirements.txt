@@ -1,0 +1,9 @@
+playwright
+pandas
+numpy
+nsepython
+beautifulsoup4
+lxml
+spacy
+requests
+python-dotenv

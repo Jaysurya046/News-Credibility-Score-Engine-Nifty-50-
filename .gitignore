@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+env/
+venv/
+data/raw/
+data/processed/
+*.html
+*.json
+article_sample.html
+tag_page_debug.html
+.pytest_cache/
+.coverage
+htmlcov/
+.playwright/
